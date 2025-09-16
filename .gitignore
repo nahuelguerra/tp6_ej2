@@ -1,0 +1,45 @@
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Carpetas de compilación
+/build/
+/dist/
+/out/
+/target/
+
+# Archivos de NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+nbactions.xml
+nb-configuration.xml
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Carpeta de imágenes de iconos (si no quieres subirlas)
+# /src/detodo/images/
+
+# Archivos de configuración personal
+*.properties.local
